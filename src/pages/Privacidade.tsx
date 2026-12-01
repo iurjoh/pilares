@@ -10,7 +10,7 @@ export default function Privacidade() {
       <div className="legal-head">
         <div className="eyebrow">{t('PILARES · DOCUMENTO PÚBLICO')}</div>
         <h1>{t('Política de Privacidade')}</h1>
-        <p className="legal-updated">{t('Última atualização: 17 de outubro de 2026')}</p>
+        <p className="legal-updated">{t('Última atualização: 1 de dezembro de 2026')}</p>
       </div>
 
       <section aria-labelledby="pp-resumo">
@@ -21,6 +21,7 @@ export default function Privacidade() {
       <section aria-labelledby="pp-controlador">
         <h2 id="pp-controlador">{t('1. Registros locais e contato público')}</h2>
         <p>{t('O Pilares não exige conta e não tem servidor próprio para guardar seus registros. Você administra os dados locais no seu navegador, pelas opções de baixar e apagar em Configurações.')}</p>
+        <p>{t('Responsável pelo projeto: Iuri Johansson. Contato para assuntos de privacidade: falepilares@gmail.com.')}</p>
         <p>{t('Para bugs e sugestões sem dados pessoais, use as Issues públicas do projeto. Não publique nomes, contatos, endereço, registros do app, informações de saúde ou outros dados pessoais.')}</p>
         <p><a href="https://github.com/iurjoh/pilares/issues" target="_blank" rel="noopener noreferrer">{t('Bugs e sugestões públicas (sem dados pessoais)')}</a></p>
       </section>
@@ -48,7 +49,7 @@ export default function Privacidade() {
 
       <section aria-labelledby="pp-base">
         <h2 id="pp-base">{t('4. Base legal (GDPR)')}</h2>
-        <p>{t('O funcionamento do diário local, a conexão opcional ao Google e os registros técnicos de hospedagem exigem análise de finalidade e base legal distinta (GDPR, art. 6.º). Humor, terapia e crença religiosa podem revelar categorias especiais (art. 9.º), que exigem condição adicional. A autorização OAuth no Google dá acesso técnico à conta, mas não substitui, por si só, um consentimento válido para todas as finalidades GDPR. Esta análise ainda não está concluída; não use este texto como sinal de liberação para testers externos.')}</p>
+        <p>{t('Humor, terapia e crença religiosa podem revelar categorias especiais de dados (GDPR, art. 9.º). Por isso, nesta fase de teste para pessoas próximas, use dados fictícios. A autorização OAuth no Google dá acesso técnico à sua conta e não substitui, por si só, um consentimento para outras finalidades.')}</p>
       </section>
 
       <section aria-labelledby="pp-terceiros">
@@ -77,12 +78,12 @@ export default function Privacidade() {
           <li>{t('Revogação do consentimento: desconecte a biblioteca no app ou revogue o acesso na sua conta da nuvem.')}</li>
           <li>{t('Reclamação: você pode reclamar à autoridade de proteção de dados do seu país (na Suécia, a IMY - Integritetsskyddsmyndigheten).')}</li>
         </ul>
-        <p>{t('O projeto ainda não oferece um canal privado de contato. Não envie pedidos de privacidade nem dados pessoais pelas Issues públicas. A definição de responsabilidades e de um canal adequado continua pendente antes de testes externos.')}</p>
+        <p>{t('Para pedidos de privacidade, escreva para falepilares@gmail.com. Não envie dados pessoais pelas Issues públicas.')}</p>
       </section>
 
       <section aria-labelledby="pp-retencao">
         <h2 id="pp-retencao">{t('8. Retenção')}</h2>
-        <p>{t('Os registros locais permanecem no navegador até você apagá-los. O token de acesso à nuvem expira em cerca de uma hora; a seleção da biblioteca permanece até ser removida. Os prazos de retenção de logs técnicos dos provedores ainda precisam ser verificados e publicados antes de testes externos.')}</p>
+        <p>{t('Os registros locais permanecem no navegador até você apagá-los. O token de acesso à nuvem expira em cerca de uma hora; a seleção da biblioteca permanece até ser removida. Os logs técnicos de acesso seguem os prazos de cada provedor, conforme a política dele.')}</p>
       </section>
 
       <section aria-labelledby="pp-mudancas">
