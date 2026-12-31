@@ -14,6 +14,7 @@ export default defineConfig({
         { src: '/favicon.svg', sizes: 'any', type: 'image/svg+xml', purpose: 'any maskable' },
       ],
     },
-    workbox: { navigateFallback: '/index.html', globPatterns: ['**/*.{js,css,html,svg,png,woff2}'] },
+    // og-*.png é para prévia de link, não para o app: fica fora do precache do service worker.
+    workbox: { navigateFallback: '/index.html', globPatterns: ['**/*.{js,css,html,svg,png,woff2}'], globIgnores: ['og-*.png'] },
   })],
 })
